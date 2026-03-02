@@ -1,0 +1,1 @@
+var json_location_3 = {"type":"FeatureCollection","name":"location_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Name":"FeelGood Geosolutions GmbH"},"geometry":{"type":"Point","coordinates":[11.639034832650328,50.447625272678309]}}]}
